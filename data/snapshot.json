@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "unidade": "Magrass Braço do Norte",
+    "uf": "SC",
+    "conta_ads": "act_26786449924318354",
+    "planilha_id": "1ClvVEhRIc1JFtdEnG4SWojjfirDhblUISPDk-0zPx6M",
+    "periodo": { "inicio": "2026-06-01", "fim": "2026-06-13", "mes_referencia": "Junho 2026" },
+    "capturado_em": "2026-06-13T13:00:00-03:00",
+    "fonte": "Meta Ads API (gasto/entrega) + Google Sheets (funil de receita)",
+    "ticket_medio_referencia": 2899.33,
+    "baseline_custo_conversa": { "min": 8, "max": 13 }
+  },
+  "midia_api": {
+    "investimento_total": 1874.79,
+    "impressoes": 142833,
+    "cliques": 1340,
+    "ctr_medio": 0.94,
+    "cpm_medio": 13.13,
+    "cpc_medio": 1.40,
+    "alcance_estimado": 92000,
+    "conversas_whatsapp": 173,
+    "leads_formulario": 2,
+    "thruplays_video": 292,
+    "custo_por_conversa": 10.84,
+    "diario": [
+      { "data": "2026-06-01", "dow": "seg", "spend": 137.08, "impressoes": 20701, "cliques": 134, "ctr": 0.65, "cpm": 6.62, "alcance": 13917 },
+      { "data": "2026-06-02", "dow": "ter", "spend": 218.10, "impressoes": 15405, "cliques": 165, "ctr": 1.07, "cpm": 14.16, "alcance": 11629 },
+      { "data": "2026-06-03", "dow": "qua", "spend": 194.07, "impressoes": 13539, "cliques": 185, "ctr": 1.37, "cpm": 14.33, "alcance": 9652 },
+      { "data": "2026-06-04", "dow": "qui", "spend": 147.67, "impressoes": 10455, "cliques": 117, "ctr": 1.12, "cpm": 14.12, "alcance": 7903 },
+      { "data": "2026-06-05", "dow": "sex", "spend": 92.75, "impressoes": 6089, "cliques": 59, "ctr": 0.97, "cpm": 15.23, "alcance": 4578 },
+      { "data": "2026-06-06", "dow": "sáb", "spend": 106.22, "impressoes": 8309, "cliques": 69, "ctr": 0.83, "cpm": 12.78, "alcance": 5883 },
+      { "data": "2026-06-07", "dow": "dom", "spend": 64.96, "impressoes": 5145, "cliques": 39, "ctr": 0.76, "cpm": 12.63, "alcance": 3636 },
+      { "data": "2026-06-08", "dow": "seg", "spend": 140.77, "impressoes": 10975, "cliques": 97, "ctr": 0.88, "cpm": 12.83, "alcance": 7719 },
+      { "data": "2026-06-09", "dow": "ter", "spend": 231.29, "impressoes": 17484, "cliques": 146, "ctr": 0.84, "cpm": 13.23, "alcance": 11557 },
+      { "data": "2026-06-10", "dow": "qua", "spend": 159.63, "impressoes": 10603, "cliques": 85, "ctr": 0.80, "cpm": 15.06, "alcance": 6737 },
+      { "data": "2026-06-11", "dow": "qui", "spend": 183.86, "impressoes": 11873, "cliques": 108, "ctr": 0.91, "cpm": 15.49, "alcance": 7614 },
+      { "data": "2026-06-12", "dow": "sex", "spend": 161.09, "impressoes": 9989, "cliques": 114, "ctr": 1.14, "cpm": 16.13, "alcance": 5669 },
+      { "data": "2026-06-13", "dow": "sáb", "spend": 37.30, "impressoes": 2266, "cliques": 22, "ctr": 0.97, "cpm": 16.46, "alcance": 1682 }
+    ],
+    "campanhas": [
+      { "nome": "[CP01] Emagrecimento WhatsApp 30.05", "tipo": "legada", "objetivo": "Conversas", "spend": 834.08, "resultado": 86, "unidade_resultado": "conversas", "custo": 9.70 },
+      { "nome": "Engajamento Abril 2026 BN e região", "tipo": "legada", "objetivo": "Conversas", "spend": 544.73, "resultado": 74, "unidade_resultado": "conversas", "custo": 7.36 },
+      { "nome": "[CP2] Lead Ads Formulário 11.06", "tipo": "metodo", "objetivo": "Leads", "spend": 101.87, "resultado": 2, "unidade_resultado": "leads", "custo": 50.94 },
+      { "nome": "[CP4] Oferta Direta 11.06", "tipo": "metodo", "objetivo": "Conversas", "spend": 98.26, "resultado": 3, "unidade_resultado": "conversas", "custo": 32.75 },
+      { "nome": "C9 Vagas de Emprego 15.05", "tipo": "recrutamento", "objetivo": "Conversas", "spend": 91.04, "resultado": 5, "unidade_resultado": "conversas", "custo": 18.21 },
+      { "nome": "[CP3] Remarketing WhatsApp 180d 11.06", "tipo": "metodo", "objetivo": "Conversas", "spend": 63.54, "resultado": 1, "unidade_resultado": "conversas", "custo": 63.54 },
+      { "nome": "C4 Oferta Direta Venda 20.05", "tipo": "legada", "objetivo": "Conversas", "spend": 62.32, "resultado": 4, "unidade_resultado": "conversas", "custo": 15.58 },
+      { "nome": "[CP1] Geração de Audiência VideoView 11.06", "tipo": "metodo", "objetivo": "ThruPlay", "spend": 19.19, "resultado": 292, "unidade_resultado": "thruplays", "custo": 0.07 }
+    ]
+  },
+  "funil_planilha": {
+    "preenchido_por": "SDR da clínica (manual)",
+    "estado": "praticamente vazio desde a troca de SDR em 11.06",
+    "resumo_topo": {
+      "leads": 228,
+      "agendamentos": 1,
+      "comparecidos": 0,
+      "fechamentos": 0,
+      "valor_fechamento": 0,
+      "ticket_medio": null,
+      "investimento_ads_registrado": 1166.33,
+      "cpl_registrado": 5.11,
+      "roas_registrado": 0.00,
+      "txc_geral": 0.00
+    },
+    "diario_registrado": {
+      "leads": 5,
+      "agendamentos": 1,
+      "comparecimentos": 0,
+      "fechamentos": 0,
+      "valor": 0,
+      "dias_preenchidos": 2,
+      "dias_no_periodo": 13
+    }
+  },
+  "discrepancias": [
+    { "tipo": "critico", "campo": "comparecimento_e_venda", "titulo": "Nenhuma venda registrada em 13 dias", "detalhe": "0 comparecimentos e 0 fechamentos lançados. Sem isso o ROAS real é impossível de calcular.", "acao": "Lançar comparecimentos e vendas da semana na planilha." },
+    { "tipo": "critico", "campo": "investimento", "titulo": "Investimento desatualizado na planilha", "registrado": 1166.33, "real_api": 1874.79, "gap": 708.46, "detalhe": "A planilha registra R$1.166 mas o gerenciador já gastou R$1.875. Diferença de R$708.", "acao": "Atualizar o investimento ou deixar o painel puxar direto da API." },
+    { "tipo": "alerta", "campo": "leads", "titulo": "Leads não estão sendo registrados no diário", "registrado_resumo": 228, "registrado_diario": 5, "real_conversas_api": 173, "detalhe": "O resumo aponta 228, o diário manual só tem 5 lançados. O SDR não está registrando lead a lead.", "acao": "Registrar os leads do dia no diário, ou conectar o registro ao WhatsApp." },
+    { "tipo": "alerta", "campo": "valor", "titulo": "Coluna de faturamento vazia", "detalhe": "Sem o valor de cada venda, o ticket médio fica em R$0 e não há custo por real vendido.", "acao": "Preencher o valor fechado em cada venda." }
+  ],
+  "prova_scs": {
+    "unidade": "Magrass Santa Cruz do Sul (unidade irmã, mesmo método)",
+    "periodo": "1 a 9 de junho de 2026",
+    "investimento": 1405.62,
+    "leads": 164,
+    "agendamentos": 19,
+    "comparecimentos": 3,
+    "fechamentos": 3,
+    "faturamento": 7598.00,
+    "ticket_medio": 2532.67,
+    "roas_real": 5.41,
+    "observacao": "Mesmos ~R$1.400 de mídia. A diferença para a Braço do Norte não foi a campanha. Foi a planilha preenchida."
+  },
+  "projecao_potencial": {
+    "nota": "PROJEÇÃO, não realizado. Aplica as taxas de conversão reais da unidade irmã (SCS) sobre os leads/investimento atuais da Braço do Norte, para ilustrar o retorno que fica invisível enquanto a planilha não é preenchida.",
+    "base_leads": 173,
+    "taxa_agendamento_scs": 0.1159,
+    "taxa_comparecimento_scs": 0.1579,
+    "taxa_fechamento_scs": 1.0,
+    "ticket_medio": 2532.67,
+    "investimento": 1874.79
+  }
+}

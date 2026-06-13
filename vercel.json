@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "functions": {
+    "api/refresh.js": { "maxDuration": 15 }
+  },
+  "headers": [
+    {
+      "source": "/api/refresh",
+      "headers": [{ "key": "Cache-Control", "value": "s-maxage=300, stale-while-revalidate=600" }]
+    }
+  ]
+}

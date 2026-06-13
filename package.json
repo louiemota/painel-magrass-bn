@@ -1,0 +1,11 @@
+{
+  "name": "painel-magrass-bn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Painel de resultado real das campanhas — Magrass Braço do Norte. Cruza Meta Ads API com a planilha de funil da clínica.",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  }
+}
